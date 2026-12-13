@@ -23,10 +23,10 @@ AI Engineering student focused on **computer vision**, **applied machine learnin
 
 ### Tools
 
-**Languages:** Python · Kotlin · Java
-**ML / CV:** PyTorch · Ultralytics YOLO · OpenCV · scikit-learn · XGBoost · pandas · NumPy
-**Android:** Jetpack Compose · Room · Coroutines · OpenGL ES / GLSL
-**Backend and tooling:** Ktor · Docker · GitHub Actions · Git
+- **Languages:** Python · Kotlin · Java
+- **ML / CV:** PyTorch · Ultralytics YOLO · OpenCV · scikit-learn · XGBoost · pandas · NumPy
+- **Android:** Jetpack Compose · Room · Coroutines · OpenGL ES / GLSL
+- **Backend and tooling:** Ktor · Docker · GitHub Actions · Git
 
 ### GitHub activity
 
