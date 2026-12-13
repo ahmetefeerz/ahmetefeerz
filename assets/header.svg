@@ -1,64 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Ahmet Efe Erzurum</title>
-  <desc id="d">AI engineering student and Android developer. Banner with a slowly turning accretion ring.</desc>
+  <desc id="d">ML engineering student working on perception, sensor fusion and autonomy. Banner with a slowly sweeping radar scope.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05070f"/>
-      <stop offset="0.6" stop-color="#0b1226"/>
-      <stop offset="1" stop-color="#140d24"/>
+      <stop offset="0" stop-color="#050a0c"/>
+      <stop offset="0.6" stop-color="#0a1418"/>
+      <stop offset="1" stop-color="#0d1a16"/>
     </linearGradient>
-    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5b8cff" stop-opacity="0.15"/>
-      <stop offset="0.35" stop-color="#ffb347"/>
-      <stop offset="0.5" stop-color="#fff4d6"/>
-      <stop offset="0.65" stop-color="#ff7a59"/>
-      <stop offset="1" stop-color="#8f6bff" stop-opacity="0.15"/>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3dff9a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3dff9a" stop-opacity="0.45"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffcf8a" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3dff9a" stroke-opacity="0.05"/>
+    </pattern>
     <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+    <clipPath id="scope"><circle cx="960" cy="150" r="120"/></clipPath>
     <style>
-      .spin { transform-origin: 960px 150px; animation: spin 24s linear infinite; }
-      .spin2 { transform-origin: 960px 150px; animation: spin 40s linear infinite reverse; }
-      .twinkle { animation: tw 6s ease-in-out infinite; }
-      .twinkle.b { animation-delay: 2s; }
-      .twinkle.c { animation-delay: 4s; }
+      .sweep { transform-origin: 960px 150px; animation: spin 6s linear infinite; }
+      .blip { animation: blip 6s linear infinite; animation-delay: .6s; opacity: 0; }
+      .b2 { animation-delay: 2.3s; }
+      .b3 { animation-delay: 4s; }
       @keyframes spin { to { transform: rotate(360deg); } }
-      @keyframes tw { 0%,100% { opacity: .25 } 50% { opacity: .9 } }
-      @media (prefers-reduced-motion: reduce) { .spin, .spin2, .twinkle { animation: none; } }
-      .name { font: 700 46px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f4f6ff; letter-spacing: .5px; }
-      .role { font: 500 21px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #b9c3e6; }
-      .tag  { font: 600 15px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #ffb347; letter-spacing: 2px; }
+      @keyframes blip { 0% { opacity: 1 } 70% { opacity: .15 } 100% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .sweep { animation: none; } .blip { animation: none; opacity: .8; } }
+      .name { font: 700 46px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef6f2; letter-spacing: .5px; }
+      .role { font: 500 21px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #a9c2b8; }
+      .tag  { font: 600 15px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #3dff9a; letter-spacing: 2px; }
+      .ring { fill: none; stroke: #3dff9a; stroke-opacity: .28; }
     </style>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="300" fill="url(#bg)"/>
-    <g fill="#ffffff">
-      <circle class="twinkle" cx="80" cy="40" r="1.2"/>
-      <circle class="twinkle b" cx="220" cy="260" r="1"/>
-      <circle class="twinkle c" cx="520" cy="30" r="1.3"/>
-      <circle class="twinkle" cx="680" cy="270" r="1"/>
-      <circle class="twinkle b" cx="760" cy="60" r="1.1"/>
-      <circle class="twinkle c" cx="1150" cy="40" r="1.2"/>
-      <circle class="twinkle" cx="1120" cy="250" r="1"/>
-      <circle class="twinkle b" cx="400" cy="250" r="0.9"/>
-      <circle class="twinkle c" cx="30" cy="180" r="1"/>
-    </g>
-    <circle cx="960" cy="150" r="150" fill="url(#glow)"/>
-    <g transform="translate(960 150) scale(1 0.32) translate(-960 -150)">
-      <g class="spin">
-        <circle cx="960" cy="150" r="128" fill="none" stroke="url(#disk)" stroke-width="22" stroke-dasharray="300 40 120 30"/>
-      </g>
-      <g class="spin2">
-        <circle cx="960" cy="150" r="160" fill="none" stroke="url(#disk)" stroke-opacity="0.45" stroke-width="8" stroke-dasharray="90 60 200 50"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="960" cy="150" r="120" fill="#03110b" stroke="#3dff9a" stroke-opacity=".5" stroke-width="2"/>
+    <circle class="ring" cx="960" cy="150" r="80"/>
+    <circle class="ring" cx="960" cy="150" r="40"/>
+    <path class="ring" d="M840 150H1080M960 30V270"/>
+    <g clip-path="url(#scope)">
+      <g class="sweep">
+        <path d="M960 150L1080 150A120 120 0 0 0 1063.9 90Z" fill="url(#sweep)"/>
+        <path d="M960 150H1080" stroke="#3dff9a" stroke-width="2" stroke-opacity=".9"/>
       </g>
     </g>
-    <circle cx="960" cy="150" r="58" fill="none" stroke="#ffe2b0" stroke-opacity="0.7" stroke-width="2.5"/>
-    <circle cx="960" cy="150" r="55" fill="#000"/>
-    <text x="70" y="108" class="tag">AI · ANDROID · 3D GRAPHICS</text>
+    <g fill="#3dff9a">
+      <circle class="blip" cx="1010" cy="185" r="4"/>
+      <circle class="blip b2" cx="905" cy="200" r="3.5"/>
+      <circle class="blip b3" cx="930" cy="95" r="4"/>
+    </g>
+    <text x="70" y="108" class="tag">PERCEPTION · SENSOR FUSION · AUTONOMY</text>
     <text x="70" y="166" class="name">Ahmet Efe Erzurum</text>
-    <text x="70" y="208" class="role">AI engineering student · Founder of AE Digital Labs</text>
+    <text x="70" y="208" class="role">ML engineering student · aiming for defense &amp; aerospace</text>
   </g>
 </svg>

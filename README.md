@@ -1,63 +1,82 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Ahmet Efe Erzurum: AI engineering student and Android developer" width="100%">
+  <img src="assets/header.svg" alt="Ahmet Efe Erzurum: ML engineering student working on perception, sensor fusion and autonomy" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://efeerzurum.com.tr"><img alt="Website" src="https://img.shields.io/badge/Website-efeerzurum.com.tr-0b1226?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ahmetefeerzurum/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ahmetefeerzurum-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.ahmetefe.pagae"><img alt="Pagae on Google Play" src="https://img.shields.io/badge/Google_Play-Pagae-01875f?style=flat-square&logo=googleplay&logoColor=white"></a>
+  <a href="https://efeerzurum.com.tr"><img alt="Website" src="https://img.shields.io/badge/Website-efeerzurum.com.tr-0a1418?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <img alt="Open to defense and aerospace internships and junior roles" src="https://img.shields.io/badge/Open_to-defense_%26_aerospace_ML_roles-1f6f4a?style=flat-square">
 </p>
 
 ## About
 
-I'm an AI engineering student who builds complete products, from the model or algorithm to the shipped app. Under **AE Digital Labs** I publish Android apps on Google Play. I write down how I measure things, and what I haven't measured.
+I'm an ML and AI engineering student. I build the software that lets a system see, estimate where it is, and decide where to go: **object detection and tracking**, **GPS/IMU state estimation** and **path planning**. My goal is a career as an ML engineer in the **defense and aerospace industry**. I'm open to internships and junior roles in that field.
 
-- **AI and machine learning:** LLM-backed features, computer vision, forecasting, leakage-safe evaluation
-- **Android:** Kotlin, Jetpack Compose, release engineering for Google Play
-- **3D graphics:** real-time rendering with OpenGL ES and GLSL, ray marching, cinematic scenes on mobile GPUs
-- **Engineering habits:** tests and CI, versioned data contracts, measured performance, plain documentation
+I hold my work to the standards that field expects:
 
-## Featured projects
+- **Measured, not assumed:** FPS, latency percentiles, RMSE over Monte Carlo seeds, benchmark medians, with the hardware named
+- **Reproducible:** seeded synthetic data, one-command experiment runs, pinned configs
+- **Interfaces as contracts:** versioned JSON schemas between modules, so detection, state estimation and planning can be integrated and tested apart
+- **Honest limits:** each project documents what was *not* measured and where the model breaks
 
-### 📖 [Pagae](https://github.com/ahmetefeerz/Pagae) · live on Google Play
-An Android PDF, EPUB and Office reader that turns documents into a real 3D book. It includes a notebook, a scanner, a cover studio, and **Efai**, an AI study assistant that cites the pages it draws from.
-`Kotlin` `Jetpack Compose` `3D rendering` `LLM integration` · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.ahmetefe.pagae)
+## Perception → state estimation → planning
 
-### 🕳️ [EFAI](https://github.com/ahmetefeerz/EFAI) · open-source Android AI assistant
-An AI assistant built around a real-time **ray-marched black hole** (OpenGL ES 3). Chat goes through a Ktor proxy to Groq, so no API key ships in the app. Answers become schema-validated cards, mini-games work offline, and the local history is encrypted.
-`Kotlin` `Jetpack Compose` `GLSL` `Ktor` `Groq`
+These three repositories form one autonomy stack. The navigation simulator takes position estimates from the sensor-fusion module through a versioned JSON interface.
 
-### 🎯 [real-time-object-detection-tracking](https://github.com/ahmetefeerz/real-time-object-detection-tracking)
-A video pipeline that runs YOLO26 detection with ByteTrack identities. FPS and latency are measured on CPU and CUDA. Results export as JSON, CSV or MOT under a versioned data contract. The repo has a test suite and CI on Ubuntu and Windows.
-`Python` `PyTorch` `Ultralytics` `OpenCV`
+### 🎯 [real-time-object-detection-tracking](https://github.com/ahmetefeerz/real-time-object-detection-tracking): perception
+YOLO26 detection with **ByteTrack** persistent IDs (Kalman prediction plus two-stage association) on video streams.
+- **Measured** on an RTX 4060 Laptop GPU: **36.2 FPS** end-to-end on 1080p, latency p50 26.3 ms / p95 34.2 ms
+- **CPU-only** (yolo26n): 21.7 FPS, which matters for edge hardware without a GPU
+- **Exports:** JSON, CSV or MOT under a versioned data contract
+- **Evaluation:** CLEAR-MOT and IDF1 tooling, a test suite and CI on Ubuntu and Windows
 
-### 📈 [price-band-forecasting](https://github.com/ahmetefeerz/price-band-forecasting)
-Ordinal price-band prediction from daily sales data. It includes automated leakage checks, time-series cross-validation, a 7-model comparison and commission-aware profit analysis. The demo uses synthetic data, and the README explains the accuracy ceiling that implies.
-`Python` `scikit-learn` `XGBoost` `pandas`
+`Python` `PyTorch` `Ultralytics` `OpenCV` `ByteTrack`
 
-<details>
-<summary><b>More projects</b></summary>
+### 🛰️ [gps-imu-sensor-fusion](https://github.com/ahmetefeerz/gps-imu-sensor-fusion): state estimation
+A planar GPS/IMU fusion simulator comparing a **linear Kalman filter**, an **EKF** and IMU-only dead reckoning.
+- **Monte Carlo:** 30 seeds per scenario
+- **Test scenarios:** **GPS outage**, sparse fixes, 50% fix dropout and high noise
+- **χ²-gated** measurement updates
+- **Result:** the EKF cuts nominal position RMSE to **2.35 m** (raw GPS: 4.23 m), and IMU-only drift reaches 182 m
 
-- **[gps-imu-sensor-fusion](https://github.com/ahmetefeerz/gps-imu-sensor-fusion):** a linear Kalman filter vs. an EKF vs. dead reckoning, compared with Monte Carlo evaluation
-- **[autonomous-navigation-simulator](https://github.com/ahmetefeerz/autonomous-navigation-simulator):** A\* and Dijkstra grid planning with measured benchmarks and dynamic replanning
-- **[AE-AI-Tracking](https://github.com/ahmetefeerz/AE-AI-Tracking):** a PyQt6 + OpenCV desktop app for single-face, multi-face and object tracking with CSRT/KCF trackers
-- **[MaxHeap-MinHeap-Homework](https://github.com/ahmetefeerz/MaxHeap-MinHeap-Homework):** generic array-based heaps in Java (coursework)
+`Python` `NumPy` `SciPy` `Kalman filtering`
 
-</details>
+### 🧭 [autonomous-navigation-simulator](https://github.com/ahmetefeerz/autonomous-navigation-simulator): planning
+Grid path planning with **A\*** and **Dijkstra**, written from scratch, plus dynamic obstacles with replanning.
+- **Correctness:** 2,000 benchmark runs with no reachability or optimal-cost mismatches between the two algorithms
+- **Speed:** on open 256² maps A\* expands 188 nodes against Dijkstra's 57,731 (1.1 ms vs. 163 ms)
+- **Honest finding:** A\* is *slower* when the goal is unreachable, and the benchmark shows it
+
+`Python` `A*` `Dijkstra` `benchmarking`
+
+### 👁️ [AE-AI-Tracking](https://github.com/ahmetefeerz/AE-AI-Tracking): interactive tracking
+A desktop app for single-face, multi-face and operator-selected object tracking.
+- **Trackers:** CSRT and KCF, with template-matching re-detection after target loss
+- **Interface:** a threaded PyQt6 UI with a live HUD
+
+`Python` `OpenCV` `PyQt6`
+
+## Other engineering work
+
+- **[price-band-forecasting](https://github.com/ahmetefeerz/price-band-forecasting):** ordinal classification with automated leakage checks, time-series cross-validation and a 7-model comparison (scikit-learn, XGBoost)
+- **[EFAI](https://github.com/ahmetefeerz/EFAI):** an open-source Android LLM assistant
+  - **Security:** chat goes through a server-side Ktor proxy, so no API key ships in the client, and local history is encrypted
+  - **Reliability:** model output is schema-validated
+  - **Graphics:** real-time ray-marched rendering in OpenGL ES 3
+- **[Pagae](https://github.com/ahmetefeerz/Pagae):** a document reader with an AI study assistant that cites its pages, published on [Google Play](https://play.google.com/store/apps/details?id=com.ahmetefe.pagae) under AE Digital Labs. It shows I can take software all the way to release.
 
 ## Tech stack
 
-**Languages**<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"> <img alt="GLSL" src="https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+**ML / computer vision**<br>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="Ultralytics YOLO" src="https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white"> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
 
-**AI / ML / computer vision**<br>
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="Ultralytics YOLO" src="https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square"> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+**Methods**<br>
+Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter / EKF · GPS/IMU fusion · A\* / Dijkstra planning · Monte Carlo evaluation · time-series cross-validation · leakage control
 
-**Android and graphics**<br>
-<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"> <img alt="Android" src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white"> <img alt="OpenGL ES" src="https://img.shields.io/badge/OpenGL_ES-5586A4?style=flat-square&logo=opengl&logoColor=white"> <img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white">
+**Engineering**<br>
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 
-**Backend and tooling**<br>
-<img alt="Ktor" src="https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+**Also:** Kotlin · Java · Jetpack Compose · OpenGL ES / GLSL · Ktor
 
 ## Activity
 
