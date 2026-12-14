@@ -93,10 +93,10 @@ Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter
 <!-- AUTO-GENERATED:RECENT:START -->
 | Repository | Last push | Language | Summary |
 |---|---|---|---|
+| [EFAI](https://github.com/ahmetefeerz/EFAI) | 2026-12-14 | Kotlin | Open-source Android AI assistant in Kotlin/Jetpack Compose with a real-time ray-marched b… |
 | [Pagae](https://github.com/ahmetefeerz/Pagae) | 2026-12-13 | Kotlin | Android PDF, EPUB & Office reader that turns documents into a real 3D book, with notebook… |
 | [autonomous-navigation-simulator](https://github.com/ahmetefeerz/autonomous-navigation-simulator) | 2026-12-13 | Python | Grid navigation simulator: A* and Dijkstra path planning, measured benchmarks, dynamic re… |
 | [gps-imu-sensor-fusion](https://github.com/ahmetefeerz/gps-imu-sensor-fusion) | 2026-12-13 | Python | GPS/IMU sensor fusion simulator: linear Kalman filter vs EKF vs dead reckoning, Monte Car… |
-| [EFAI](https://github.com/ahmetefeerz/EFAI) | 2026-12-13 | Kotlin | Open-source Android AI assistant in Kotlin/Jetpack Compose with a real-time ray-marched b… |
 | [MaxHeap-MinHeap-Homework](https://github.com/ahmetefeerz/MaxHeap-MinHeap-Homework) | 2026-12-13 | Java | Generic array-based max-heap and min-heap in Java (1-indexed binary heap, bottom-up build… |
 <!-- AUTO-GENERATED:RECENT:END -->
 
@@ -113,12 +113,12 @@ Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter
 **Latest commits**
 
 <!-- AUTO-GENERATED:COMMITS:START -->
+- [prompt: EfAi knows itself, Pagae and its developer](https://github.com/ahmetefeerz/EFAI/commit/94354d71a7f701e8f38ad3397a1e0bc7c7117b95) in `EFAI` · 2026-12-14
+- [docs: 0.5.0 signed package results](https://github.com/ahmetefeerz/EFAI/commit/2b2895884f050d8dc95e37204efd376f1753c06d) in `EFAI` · 2026-12-14
 - [Pagae 2.5.0: Blender desk themes, Efai context across pages](https://github.com/ahmetefeerz/Pagae/commit/ea83f4f7c172f7b1bc2e7fed8ee6b4ead20cbebe) in `Pagae` · 2026-12-13
 - [Pagae 2.4.0: Tools sheet with categories, cleaner reader bar, DOCX export, bloc…](https://github.com/ahmetefeerz/Pagae/commit/8ed200572f84f7b6b108e3bf23e37c99e8e89dcd) in `Pagae` · 2026-12-13
 - [Record passing CI run in task status](https://github.com/ahmetefeerz/autonomous-navigation-simulator/commit/15cd3e2954a462cf64c6957c957e8f7659da5a13) in `autonomous-navigation-simulator` · 2026-12-13
 - [Record passing CI run in task status](https://github.com/ahmetefeerz/gps-imu-sensor-fusion/commit/cfdb07d7d2115fdadbf2e6e5fb721214da6a9bb1) in `gps-imu-sensor-fusion` · 2026-12-13
-- [Grid navigation simulator with A*, Dijkstra and replanning](https://github.com/ahmetefeerz/autonomous-navigation-simulator/commit/e239b494636197f203a1897d530d301b119a90e0) in `autonomous-navigation-simulator` · 2026-12-13
-- [GPS/IMU sensor fusion simulator with linear KF and EKF](https://github.com/ahmetefeerz/gps-imu-sensor-fusion/commit/e3104cebbc8456d26d847cef2d97af7fe14a0795) in `gps-imu-sensor-fusion` · 2026-12-13
 <!-- AUTO-GENERATED:COMMITS:END -->
 
 ## How I work
@@ -130,6 +130,6 @@ I own the design, review and release of everything here. I use AI coding assista
 <p align="center">
   <a href="https://efeerzurum.com.tr">efeerzurum.com.tr</a> · <a href="https://www.linkedin.com/in/ahmetefeerzurum/">LinkedIn</a> · <a href="https://github.com/ahmetefeerz?tab=repositories">All repositories</a><br>
 <!-- AUTO-GENERATED:STAMP:START -->
-<sub>Generated sections refreshed 2026-12-13 by a scheduled GitHub Action.</sub>
+<sub>Generated sections refreshed 2026-12-14 by a scheduled GitHub Action.</sub>
 <!-- AUTO-GENERATED:STAMP:END -->
 </p>
