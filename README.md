@@ -93,7 +93,7 @@ Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter
 <!-- AUTO-GENERATED:RECENT:START -->
 | Repository | Last push | Language | Summary |
 |---|---|---|---|
-| [EFAI](https://github.com/ahmetefeerz/EFAI) | 2026-12-14 | Kotlin | Open-source Android AI assistant in Kotlin/Jetpack Compose with a real-time ray-marched b… |
+| [EFAI](https://github.com/ahmetefeerz/EFAI) | 2026-12-16 | Kotlin | Open-source Android AI assistant in Kotlin/Jetpack Compose with a real-time ray-marched b… |
 | [Pagae](https://github.com/ahmetefeerz/Pagae) | 2026-12-13 | Kotlin | Android PDF, EPUB & Office reader that turns documents into a real 3D book, with notebook… |
 | [autonomous-navigation-simulator](https://github.com/ahmetefeerz/autonomous-navigation-simulator) | 2026-12-13 | Python | Grid navigation simulator: A* and Dijkstra path planning, measured benchmarks, dynamic re… |
 | [gps-imu-sensor-fusion](https://github.com/ahmetefeerz/gps-imu-sensor-fusion) | 2026-12-13 | Python | GPS/IMU sensor fusion simulator: linear Kalman filter vs EKF vs dead reckoning, Monte Car… |
@@ -113,8 +113,8 @@ Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter
 **Latest commits**
 
 <!-- AUTO-GENERATED:COMMITS:START -->
-- [prompt: EfAi knows itself, Pagae and its developer](https://github.com/ahmetefeerz/EFAI/commit/94354d71a7f701e8f38ad3397a1e0bc7c7117b95) in `EFAI` · 2026-12-14
-- [docs: 0.5.0 signed package results](https://github.com/ahmetefeerz/EFAI/commit/2b2895884f050d8dc95e37204efd376f1753c06d) in `EFAI` · 2026-12-14
+- [prompt: keep Pagae's Efai helper distinct from EfAi](https://github.com/ahmetefeerz/EFAI/commit/aebc7dd82b964ffba3d936e6058bad595b14664c) in `EFAI` · 2026-12-16
+- [prompt: knowledge section in natural Turkish](https://github.com/ahmetefeerz/EFAI/commit/2c322520ed00aa206cb74c883d9d22b762e08273) in `EFAI` · 2026-12-16
 - [Pagae 2.5.0: Blender desk themes, Efai context across pages](https://github.com/ahmetefeerz/Pagae/commit/ea83f4f7c172f7b1bc2e7fed8ee6b4ead20cbebe) in `Pagae` · 2026-12-13
 - [Pagae 2.4.0: Tools sheet with categories, cleaner reader bar, DOCX export, bloc…](https://github.com/ahmetefeerz/Pagae/commit/8ed200572f84f7b6b108e3bf23e37c99e8e89dcd) in `Pagae` · 2026-12-13
 - [Record passing CI run in task status](https://github.com/ahmetefeerz/autonomous-navigation-simulator/commit/15cd3e2954a462cf64c6957c957e8f7659da5a13) in `autonomous-navigation-simulator` · 2026-12-13
@@ -130,6 +130,6 @@ I own the design, review and release of everything here. I use AI coding assista
 <p align="center">
   <a href="https://efeerzurum.com.tr">efeerzurum.com.tr</a> · <a href="https://www.linkedin.com/in/ahmetefeerzurum/">LinkedIn</a> · <a href="https://github.com/ahmetefeerz?tab=repositories">All repositories</a><br>
 <!-- AUTO-GENERATED:STAMP:START -->
-<sub>Generated sections refreshed 2026-12-14 by a scheduled GitHub Action.</sub>
+<sub>Generated sections refreshed 2026-12-16 by a scheduled GitHub Action.</sub>
 <!-- AUTO-GENERATED:STAMP:END -->
 </p>
