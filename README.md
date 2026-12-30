@@ -93,7 +93,7 @@ Object detection · multi-object tracking (ByteTrack, CSRT/KCF) · Kalman filter
 <!-- AUTO-GENERATED:RECENT:START -->
 | Repository | Last push | Language | Summary |
 |---|---|---|---|
-| [Pagae](https://github.com/ahmetefeerz/Pagae) | 2026-12-29 | Kotlin | Android PDF, EPUB & Office reader that turns documents into a real 3D book, with notebook… |
+| [Pagae](https://github.com/ahmetefeerz/Pagae) | 2026-12-30 | Kotlin | Android PDF, EPUB & Office reader that turns documents into a real 3D book, with notebook… |
 | [EFAI](https://github.com/ahmetefeerz/EFAI) | 2026-12-27 | Kotlin | Open-source Android AI assistant in Kotlin/Jetpack Compose with a real-time ray-marched b… |
 | [autonomous-navigation-simulator](https://github.com/ahmetefeerz/autonomous-navigation-simulator) | 2026-12-13 | Python | Grid navigation simulator: A* and Dijkstra path planning, measured benchmarks, dynamic re… |
 | [gps-imu-sensor-fusion](https://github.com/ahmetefeerz/gps-imu-sensor-fusion) | 2026-12-13 | Python | GPS/IMU sensor fusion simulator: linear Kalman filter vs EKF vs dead reckoning, Monte Car… |
@@ -130,6 +130,6 @@ I own the design, review and release of everything here. I use AI coding assista
 <p align="center">
   <a href="https://efeerzurum.com.tr">efeerzurum.com.tr</a> · <a href="https://www.linkedin.com/in/ahmetefeerzurum/">LinkedIn</a> · <a href="https://github.com/ahmetefeerz?tab=repositories">All repositories</a><br>
 <!-- AUTO-GENERATED:STAMP:START -->
-<sub>Generated sections refreshed 2026-12-29 by a scheduled GitHub Action.</sub>
+<sub>Generated sections refreshed 2026-12-30 by a scheduled GitHub Action.</sub>
 <!-- AUTO-GENERATED:STAMP:END -->
 </p>
